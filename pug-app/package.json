@@ -1,0 +1,14 @@
+{
+  "name": "pug-app",
+  "version": "1.0.0",
+  "description": "KT12 - демонстрация шаблонизатора Pug на Express (layout + include)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pug": "^3.0.3"
+  }
+}

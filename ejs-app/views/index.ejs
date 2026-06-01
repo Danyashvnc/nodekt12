@@ -1,0 +1,23 @@
+<%- include("partials/header") %>
+
+  <h1><%= title %></h1>
+  <p class="greeting">Добро пожаловать, <strong><%= user %></strong>!</p>
+
+  <p>Всего товаров в каталоге: <%= products.length %></p>
+
+  <div class="cards">
+    <% products.forEach(function(product) { %>
+      <div class="card <%= product.inStock ? 'in-stock' : 'out-stock' %>">
+        <h3><%= product.name %></h3>
+        <p class="price"><%= product.price %> €</p>
+        <% if (product.inStock) { %>
+          <span class="badge ok">В наличии</span>
+        <% } else { %>
+          <span class="badge no">Нет в наличии</span>
+        <% } %>
+        <a class="details" href="/product/<%= product.id %>">Подробнее →</a>
+      </div>
+    <% }); %>
+  </div>
+
+<%- include("partials/footer") %>

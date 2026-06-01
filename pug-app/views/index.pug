@@ -1,0 +1,16 @@
+extends layout
+
+block content
+  h1= heading
+  p.lead Выберите курс из нашего каталога и начните обучение уже сегодня.
+
+  p Всего курсов: #{courses.length}
+
+  .cards
+    each course in courses
+      .card
+        h3= course.title
+        p.meta
+          span.badge= course.level
+          span.hours #{course.hours} ч.
+        a.details(href="/about") Подробнее →
